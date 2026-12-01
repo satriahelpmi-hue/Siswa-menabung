@@ -1,0 +1,24 @@
+name: tabungan_siswa
+description: Offline student savings ledger.
+publish_to: none
+version: 0.2.0+2
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.4.1
+  path: ^1.9.1
+  intl: ^0.20.2
+  excel: ^4.0.6
+  archive: ^3.6.1
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  cross_file: ^0.3.4+2
+  file_picker: ^8.1.7
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
